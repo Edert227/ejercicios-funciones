@@ -1,0 +1,105 @@
+/* --- 1. Estilos Generales y del Cuerpo --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9; /* Fondo suave */
+    color: #333;
+}
+
+header {
+    background-color: #4CAF50; /* Verde principal */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- 2. Estilos del Menú de Navegación (NAV) --- */
+nav {
+    width: 250px;
+    background-color: #333; /* Fondo oscuro del menú */
+    color: white;
+    padding: 20px;
+    float: left; /* Coloca el menú a la izquierda */
+    min-height: 80vh; /* Altura mínima para que se vea bien */
+}
+
+nav h2 {
+    color: #f7b731; /* Color de acento para el título del menú */
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #555;
+}
+
+/* --- 3. Estilos de la Lista Principal --- */
+nav ul {
+    list-style: none; /* Elimina los puntos */
+    padding: 0;
+    margin: 10px 0;
+}
+
+nav > ul > li {
+    margin-bottom: 15px;
+    position: relative; /* Esencial para el submenú desplegable */
+}
+
+/* Estilo para los enlaces principales */
+nav a {
+    text-decoration: none; /* Elimina el subrayado */
+    color: white;
+    display: block; /* Ocupa todo el ancho */
+    padding: 8px 10px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #555; /* Efecto al pasar el ratón */
+    border-radius: 4px;
+}
+
+/* --- 4. Estilos del Submenú Desplegable --- */
+.submenu {
+    max-height: 0; /* Oculta el submenú por defecto */
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out; /* Animación de despliegue */
+    background-color: #222; /* Fondo ligeramente más oscuro */
+    margin-top: 5px;
+    border-radius: 0 0 4px 4px;
+}
+
+.submenu li a {
+    padding-left: 30px; /* Sangría para diferenciar */
+    color: #ccc;
+    font-size: 0.9em;
+}
+
+.submenu li a:hover {
+    background-color: #444;
+    color: white;
+}
+
+/* Habilidad para desplegar el submenú al pasar el ratón sobre el elemento padre (li) */
+nav > ul > li:hover > .submenu {
+    max-height: 300px; /* Muestra el submenú (debe ser lo suficientemente grande) */
+}
+
+/* --- 5. Estilos del Contenido Principal (MAIN) --- */
+main {
+    margin-left: 290px; /* Deja espacio para la barra de navegación (250px + padding/margen) */
+    padding: 20px;
+}
+
+main section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+main h2 {
+    color: #4CAF50;
+    border-bottom: 2px dashed #ddd;
+    padding-bottom: 10px;
+}
