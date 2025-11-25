@@ -55,3 +55,28 @@ p {
     color: #222;
     font-weight: bold;
 }
+.figura {
+    width: 450px;     
+    display: block;
+    margin: 0 auto 20px;
+   
+}
+.btn-salir {
+    display: block;
+    width: 60%;                
+    margin: 15px auto 0;       
+    text-align: center;
+    background-color: #242323; 
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+}
+
+.btn-salir:hover {
+    background-color: #6b1616;
+    transform: scale(1.03);
+}
+
